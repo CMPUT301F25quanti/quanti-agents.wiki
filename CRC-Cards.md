@@ -1,5 +1,5 @@
 <details>
-# <summary><b>Entrant</b></summary>
+<summary><b>Entrant</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -16,7 +16,7 @@
 ---
 
 <details>
-# <summary><b>Organizer</b></summary>
+<summary><b>Organizer</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -36,7 +36,7 @@
 ---
 
 <details>
-# <summary><b>Administrator</b></summary>
+<summary><b>Administrator</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -52,7 +52,7 @@
 ---
 
 <details>
-# <summary><b>Event</b></summary>
+<summary><b>Event</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -67,7 +67,7 @@
 ---
 
 <details>
-# <summary><b>WaitingList</b></summary>
+<summary><b>WaitingList</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -83,7 +83,7 @@
 ---
 
 <details>
-# <summary><b>LotterySystem</b></summary>
+<summary><b>LotterySystem</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -98,7 +98,7 @@
 ---
 
 <details>
-# <summary><b>NotificationSystem</b></summary>
+<summary><b>NotificationSystem</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -112,7 +112,7 @@
 ---
 
 <details>
-# <summary><b>QRCodeManager</b></summary>
+<summary><b>QRCodeManager</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -126,7 +126,7 @@
 ---
 
 <details>
-# <summary><b>ImageStorage</b></summary>
+<summary><b>ImageStorage</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -140,7 +140,7 @@
 ---
 
 <details>
-# <summary><b>Profile</b></summary>
+<summary><b>Profile</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -154,7 +154,7 @@
 ---
 
 <details>
-# <summary><b>GeolocationService (Optional)</b></summary>
+<summary><b>GeolocationService (Optional)</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -167,7 +167,7 @@
 ---
 
 <details>
-# <summary><b>FirebaseIntegration</b></summary>
+<summary><b>FirebaseIntegration</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -181,7 +181,7 @@
 ---
 
 <details>
-# <summary><b>DeviceIdentifier</b></summary>
+<summary><b>DeviceIdentifier</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
@@ -194,7 +194,7 @@
 ---
 
 <details>
-# <summary><b>RegistrationManager</b></summary>
+<summary><b>RegistrationManager</b></summary>
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|------------------|
