@@ -1,3 +1,6 @@
+# System CRC Cards Overview
+
+## **Entrant**
 <details>
 <summary><b>Entrant</b></summary>
 
@@ -15,6 +18,7 @@
 
 ---
 
+## **Organizer**
 <details>
 <summary><b>Organizer</b></summary>
 
@@ -35,6 +39,7 @@
 
 ---
 
+## **Administrator**
 <details>
 <summary><b>Administrator</b></summary>
 
@@ -51,6 +56,7 @@
 
 ---
 
+## **Event**
 <details>
 <summary><b>Event</b></summary>
 
@@ -66,6 +72,7 @@
 
 ---
 
+## **WaitingList**
 <details>
 <summary><b>WaitingList</b></summary>
 
@@ -82,6 +89,7 @@
 
 ---
 
+## **LotterySystem**
 <details>
 <summary><b>LotterySystem</b></summary>
 
@@ -97,6 +105,7 @@
 
 ---
 
+## **NotificationSystem**
 <details>
 <summary><b>NotificationSystem</b></summary>
 
@@ -111,6 +120,7 @@
 
 ---
 
+## **QRCodeManager**
 <details>
 <summary><b>QRCodeManager</b></summary>
 
@@ -125,6 +135,7 @@
 
 ---
 
+## **ImageStorage**
 <details>
 <summary><b>ImageStorage</b></summary>
 
@@ -139,6 +150,7 @@
 
 ---
 
+## **Profile**
 <details>
 <summary><b>Profile</b></summary>
 
@@ -153,6 +165,7 @@
 
 ---
 
+## **GeolocationService (Optional)**
 <details>
 <summary><b>GeolocationService (Optional)</b></summary>
 
@@ -166,6 +179,7 @@
 
 ---
 
+## **FirebaseIntegration**
 <details>
 <summary><b>FirebaseIntegration</b></summary>
 
@@ -180,6 +194,7 @@
 
 ---
 
+## **DeviceIdentifier**
 <details>
 <summary><b>DeviceIdentifier</b></summary>
 
@@ -193,6 +208,7 @@
 
 ---
 
+## **RegistrationManager**
 <details>
 <summary><b>RegistrationManager</b></summary>
 
