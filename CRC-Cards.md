@@ -1,5 +1,3 @@
-# **CRC Cards**
-
 <details>
 <summary><b>Entrant</b></summary>
 
