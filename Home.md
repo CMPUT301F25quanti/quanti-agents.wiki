@@ -5,7 +5,7 @@ _App name_ is a cutting-edge app that allows for users to sign up for high-deman
 
 ## Project Part 2
 
-| CRC Cards | Story Board | User Interface Mockups |
+|[CRC Cards](https://github.com/CMPUT301F25quanti/quanti-agents/wiki/CRC-Cards)| [Story Board](https://github.com/CMPUT301F25quanti/quanti-agents/wiki/Storyboard) | [User Interface Mockups](https://github.com/CMPUT301F25quanti/quanti-agents/wiki/User-Interface-Mockups) |
 |------------|--------------|-------------------------|
 
 ***
