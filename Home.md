@@ -1,5 +1,5 @@
 
-_App name_ is a cutting-edge app that allows for users to sign up for high-demand community events through a lottery based waiting list.
+_EqualEntry_ is a cutting-edge app that allows for users to sign up for high-demand community events through a lottery based waiting list.
 
 ***
 
