@@ -7,7 +7,8 @@ _**NOTES:**_<br>
 ***
 
 
-![](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/Storyboard.png)
+![](
+![](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/Storyboard_v2.png)
 
 ### Citations:
 
