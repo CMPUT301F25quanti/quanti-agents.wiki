@@ -603,7 +603,7 @@ All team members were present:
 - Clear reminders on workflow reduced risk of future merge mistakes.
 ---
 
-## ⚙️ What Can Be Improved
+##  What Can Be Improved
 
 - Avoid accidental commits to `main`; always confirm branch first.
 - Keep UML synchronized with structural code changes.
