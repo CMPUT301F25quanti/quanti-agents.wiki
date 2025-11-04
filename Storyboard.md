@@ -8,7 +8,8 @@ _**NOTES:**_<br>
 
 
 
-![](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/Storyboard_v2.png)
+![alt text](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/Event%20Lottery%20System%20App%20StoryBoard.png)
+
 
 ### Citations:
 
