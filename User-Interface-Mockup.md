@@ -7,7 +7,7 @@ _**NOTES:**_ <br>
 ***
 
 
-![](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/UI-Mockup.png)
+![](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project_3_Documentation/Part4Mockup.png)
 
 ### Citations:
 -Used Figma for creating UI Mock Up. 
