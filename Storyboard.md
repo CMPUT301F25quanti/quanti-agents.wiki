@@ -8,7 +8,7 @@ _**NOTES:**_<br>
 
 
 
-![alt text](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project%20Part%202/Event%20Lottery%20System%20App%20StoryBoard.png)
+![alt text](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/Project_3_Documentation/Part4StoryBoard.png)
 
 
 ### Citations:
