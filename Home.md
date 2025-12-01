@@ -14,7 +14,7 @@ _EqualEntry_ is a cutting-edge app that allows for users to sign up for high-dem
 
 ## Project Part 3
  
-[**UML**](https://github.com/CMPUT301F25quanti/quanti-agents/wiki/UML)
+[**UML**](https://github.com/CMPUT301F25quanti/quanti-agents/blob/main/doc/FINALUML.png)
 
 
 ## Team
